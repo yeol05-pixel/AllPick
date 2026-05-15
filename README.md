@@ -2,6 +2,16 @@
 
 > 유튜브 영상 한 줄로 최저가를 찾아주는 가격 비교 서비스. 영상 메타데이터를 LLM으로 분석해 정확한 상품을 추출하고, **네이버 쇼핑·쿠팡·알리·당근·번개** 5개 플랫폼에서 한 번에 비교합니다. **제품 이상형 월드컵**, **해외직구 가격 비교** 부가 기능 포함.
 
+## 시연 영상
+
+### Demo 1
+
+https://github.com/yeol05-pixel/AllPick/raw/main/docs/demo/demo-1.mp4
+
+### Demo 2
+
+https://github.com/yeol05-pixel/AllPick/raw/main/docs/demo/demo-2.mp4
+
 ---
 
 ## 주요 기능
