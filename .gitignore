@@ -1,0 +1,14 @@
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+.claude/
+*.iml
+
+# Secrets — also gitignored inside backend/ but listed here for safety
+**/.env
+**/.env.local
+
+# Local session/work artifacts
+session-report-*.html
+CLAUD.md
